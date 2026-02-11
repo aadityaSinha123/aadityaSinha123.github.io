@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSkin - HealthHack 2026 Poster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            -webkit-print-color-adjust: exact;
+        }
+        
+        /* Poster Container - Optimized for 16:9 or Landscape Print */
+        .poster-container {
+            max-width: 100%;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .bg-medical-gradient {
+            background: linear-gradient(135deg, #0f766e 0%, #0e7490 100%);
+        }
+        
+        .section-header {
+            border-bottom: 2px solid #0e7490;
+            padding-bottom: 0.25rem;
+            margin-bottom: 0.75rem;
+            color: #164e63;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            padding: 1rem;
+            height: 100%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Image handling */
+        .poster-img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 0.5rem;
+            border: 1px solid #e2e8f0;
+        }
+
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        .screenshot-grid img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        @media print {
+            body { background: white; margin: 0; }
+            .poster-container { box-shadow: none; margin: 0; width: 100%; max-width: none; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 min-h-screen flex justify-center items-start">
+
+    <!-- Poster Container (Fixed width for consistency, responsive scaling) -->
+    <div class="poster-container w-[1600px] min-h-[1100px] flex flex-col">
+        
+        <!-- Header Section -->
+        <header class="bg-medical-gradient text-white p-6 flex justify-between items-center relative overflow-hidden h-[180px]">
+            <!-- Decorative circle -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
+            
+            <!-- University Logo -->
+            <div class="z-10 w-[150px] h-[150px] bg-white rounded-lg p-2 flex items-center justify-center mr-6 shadow-lg">
+                <!-- Using VIT.jpeg as inferred from registration numbers -->
+                <img src="JHU.jpeg" alt="JHU Logo" class="max-w-full max-h-full object-contain">
+            </div>
+
+            <!-- Title Info -->
+            <div class="z-10 flex-grow border-l border-teal-400/30 pl-6">
+                <div class="flex items-center gap-4 mb-2">
+                    <span class="bg-white/20 px-3 py-1 rounded-full text-sm font-semibold tracking-wider">HEALTHHACK 2026</span>
+                    <span class="bg-teal-400/20 px-3 py-1 rounded-full text-sm font-semibold tracking-wider text-teal-100 border border-teal-400/30">LEVEL 2: FINAL POSTER</span>
+                </div>
+                <h1 class="text-6xl font-extrabold tracking-tight mb-1">SMARTSKIN</h1>
+                <p class="text-2xl text-teal-100 font-light italic">Scan. Detect. Protect. <span class="text-sm not-italic ml-4 opacity-80">| AI-Powered Early Detection System</span></p>
+            </div>
+            
+            <!-- QR Code & Team -->
+            <div class="z-10 flex gap-6 items-center">
+                <!-- Team List -->
+                <div class="text-right">
+                    <p class="text-[10px] text-teal-200 uppercase tracking-widest mb-1">Team ID: SmartSkin</p>
+                    <div class="grid grid-cols-2 gap-x-6 gap-y-0 text-sm font-medium text-teal-50">
+                        <p>Yash Mehrotra <span class="text-xs opacity-70">23BCE10942</span></p>
+                        <p>Murugavel J <span class="text-xs opacity-70">23MIM10074</span></p>
+                        <p>Devavrat Verma <span class="text-xs opacity-70">23BCE11193</span></p>
+                        <p>Kashika <span class="text-xs opacity-70">24BAI10212</span></p>
+                        <p>Aditya Soni <span class="text-xs opacity-70">23BAI11002</span></p>
+                        <p>Sunaina Thomas <span class="text-xs opacity-70">24BAI10417</span></p>
+                    </div>
+                </div>
+                <!-- QR Image -->
+                <div class="bg-white p-2 rounded-lg w-[100px] h-[100px] flex flex-col items-center justify-center shadow-lg">
+                    <img src="VIT.jpeg" alt="Scan to Try" class="w-full h-full object-contain">
+                    <p class="text-[6px] text-black font-bold mt-1 uppercase">VIT BHOPAL UNIVERSITY</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="flex-grow p-5 grid grid-cols-12 gap-5 bg-slate-50">
+
+            <!-- COLUMN 1 (Left): 4 Cols wide -->
+            <div class="col-span-12 lg:col-span-4 flex flex-col gap-5">
+                
+                <!-- Problem Statement -->
+                <div class="card bg-red-50/50 border-red-100">
+                    <h2 class="section-header text-red-800 border-red-200">
+                        <i class="fas fa-exclamation-triangle"></i> Problem Statement
+                    </h2>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-3">
+                        In India, <strong>limited access to dermatologists</strong> (1 per 100,000 people) leads to delayed diagnosis. High population density and tropical climate conditions exacerbate preventable skin disorders.
+                    </p>
+                    <!-- Visual Problem Representation -->
+                    <div class="flex-grow flex items-center justify-center bg-white border border-red-100 rounded p-2 overflow-hidden">
+                        <img src="ps.png" alt="Problem Context" class="max-h-[180px] object-contain">
+                    </div>
+                </div>
+
+                <!-- Proposed Solution -->
+                <div class="card">
+                    <h2 class="section-header">
+                        <i class="fas fa-mobile-alt"></i> Proposed Solution
+                    </h2>
+                    <div class="grid grid-cols-2 gap-2 mb-2">
+                        <div class="bg-teal-50 p-2 rounded border border-teal-100">
+                            <h3 class="font-bold text-teal-900 text-xs"><i class="fas fa-camera mr-1"></i> Scan & Detect</h3>
+                            <p class="text-[10px] text-teal-800">CNN-based image analysis.</p>
+                        </div>
+                        <div class="bg-blue-50 p-2 rounded border border-blue-100">
+                            <h3 class="font-bold text-blue-900 text-xs"><i class="fas fa-map-marker-alt mr-1"></i> DermFinder</h3>
+                            <p class="text-[10px] text-blue-800">Locate & Navigate to clinics.</p>
+                        </div>
+                        <div class="bg-indigo-50 p-2 rounded border border-indigo-100">
+                            <h3 class="font-bold text-indigo-900 text-xs"><i class="fas fa-pills mr-1"></i> MedTrack</h3>
+                            <p class="text-[10px] text-indigo-800">Reminders & Prescriptions.</p>
+                        </div>
+                         <div class="bg-purple-50 p-2 rounded border border-purple-100">
+                            <h3 class="font-bold text-purple-900 text-xs"><i class="fas fa-network-wired mr-1"></i> Dashboard</h3>
+                            <p class="text-[10px] text-purple-800">Doctor-Patient connection.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Methodology -->
+                 <div class="card">
+                    <h2 class="section-header">
+                        <i class="fas fa-cogs"></i> Methodology & Architecture
+                    </h2>
+                    <!-- Architecture Diagram -->
+                    <div class="bg-white p-1 rounded border border-slate-200 mb-2">
+                         <img src="image.png" alt="System Architecture" class="w-full h-auto object-contain">
+                    </div>
+                    
+                    <div class="space-y-2 mt-auto">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-slate-200 text-slate-700 text-xs font-bold px-2 py-0.5 rounded">Input</span>
+                            <span class="text-xs text-slate-600">Image Acquisition + Symptom Text</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="bg-slate-200 text-slate-700 text-xs font-bold px-2 py-0.5 rounded">Core</span>
+                            <span class="text-xs text-slate-600">CNN (Visual) + BERT (Text) Fusion</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="bg-slate-200 text-slate-700 text-xs font-bold px-2 py-0.5 rounded">Cloud</span>
+                            <span class="text-xs text-slate-600">Google Cloud Run + Firebase Backend</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- COLUMN 2 (Center): 4 Cols wide -->
+            <div class="col-span-12 lg:col-span-4 flex flex-col gap-5">
+                
+                <!-- App Interface (Visual Focus) -->
+                <div class="card bg-slate-900 text-white border-slate-800">
+                    <h2 class="section-header text-white border-slate-700">
+                        <i class="fas fa-mobile"></i> App Interface
+                    </h2>
+                    
+                    <div class="screenshot-grid mt-2 flex-grow">
+                        <!-- Using the specific WhatsApp filenames provided -->
+                        <div class="relative group">
+                            <img src="WhatsApp Image 2026-02-11 at 22.04.16.jpeg" alt="Home Screen" class="h-full object-cover">
+                            <span class="absolute bottom-1 left-1 bg-black/70 text-white text-[10px] px-1 rounded">Home</span>
+                        </div>
+                        <div class="relative group">
+                            <img src="WhatsApp Image 2026-02-11 at 22.04.17.jpeg" alt="Scan Results" class="h-full object-cover">
+                            <span class="absolute bottom-1 left-1 bg-black/70 text-white text-[10px] px-1 rounded">Scan Your Skin</span>
+                        </div>
+                         <div class="relative group">
+                            <img src="WhatsApp Image 2026-02-11 at 22.04.17 (1).jpeg" alt="Map View" class="h-full object-cover">
+                            <span class="absolute bottom-1 left-1 bg-black/70 text-white text-[10px] px-1 rounded">DermFinder</span>
+                        </div>
+                         <div class="relative group">
+                            <img src="WhatsApp Image 2026-02-11 at 22.09.22.jpeg" alt="Doctor Profile" class="h-full object-cover">
+                            <span class="absolute bottom-1 left-1 bg-black/70 text-white text-[10px] px-1 rounded">AI Chat Screen</span>
+                        </div>
+                    </div>
+                    <p class="text-center text-xs text-slate-400 mt-2 italic">Live Screenshots from Application</p>
+                </div>
+
+                <!-- Advantages -->
+                <div class="card">
+                     <h2 class="section-header">
+                        <i class="fas fa-thumbs-up"></i> Key Advantages
+                    </h2>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3 items-start">
+                            <i class="fas fa-microchip text-teal-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Hardware Agnostic</h4>
+                                <p class="text-xs text-slate-600">Cloud inference means it runs smoothly on ₹5,000 Android phones.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <i class="fas fa-shield-alt text-teal-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Privacy First</h4>
+                                <p class="text-xs text-slate-600">HIPAA-aligned security with encrypted patient records.</p>
+                            </div>
+                        </li>
+                         <li class="flex gap-3 items-start">
+                            <i class="fas fa-leaf text-teal-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Scalable & Green</h4>
+                                <p class="text-xs text-slate-600">Serverless architecture scales to zero, saving energy and cost.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- COLUMN 3 (Right): 4 Cols wide -->
+            <div class="col-span-12 lg:col-span-4 flex flex-col gap-5">
+                
+                <!-- Results & Performance -->
+                <div class="card bg-teal-50 border-teal-200">
+                    <h2 class="section-header text-teal-800 border-teal-300">
+                        <i class="fas fa-chart-line"></i> Results
+                    </h2>
+                    
+                    <!-- KPI Metrics -->
+                    <div class="flex justify-between mb-3 gap-2">
+                        <div class="bg-white p-2 rounded border border-teal-100 flex-1 text-center">
+                            <div class="text-2xl font-black text-teal-600">97.5%</div>
+                            <div class="text-[10px] font-bold text-gray-500 uppercase">Accuracy</div>
+                        </div>
+                        <div class="bg-white p-2 rounded border border-teal-100 flex-1 text-center">
+                            <div class="text-2xl font-black text-blue-600">&lt;30s</div>
+                            <div class="text-[10px] font-bold text-gray-500 uppercase">Latency</div>
+                        </div>
+                        <div class="bg-white p-2 rounded border border-teal-100 flex-1 text-center">
+                            <div class="text-2xl font-black text-purple-600">198</div>
+                            <div class="text-[10px] font-bold text-gray-500 uppercase">Classes</div>
+                        </div>
+                    </div>
+
+                    <!-- Graphs from user files -->
+                    <div class="grid grid-cols-2 gap-2 flex-grow">
+                        <div class="bg-white p-1 rounded border border-teal-100">
+                            <p class="text-[10px] text-center font-bold mb-1">Model Accuracy</p>
+                            <img src="acc.png" alt="Accuracy Graph" class="w-full h-auto">
+                        </div>
+                        <div class="bg-white p-1 rounded border border-teal-100">
+                            <p class="text-[10px] text-center font-bold mb-1">Loss Curve</p>
+                            <img src="loss.png" alt="Loss Graph" class="w-full h-auto">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Future Scope & Impact -->
+                <div class="card">
+                     <h2 class="section-header">
+                        <i class="fas fa-rocket"></i> Impact & Future
+                    </h2>
+                    <div class="mb-3">
+                        <!-- Future Image -->
+                        <img src="future.png" alt="Future Roadmap" class="w-full rounded border border-slate-100 mb-2">
+                        <p class="text-xs text-gray-600 italic text-center">Roadmap: Telemedicine & Wearables</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-2">
+                        <h4 class="text-sm font-bold text-slate-800 mb-1">Sustainability</h4>
+                        <p class="text-xs text-gray-600">
+                            Revenue model includes 3D-printed dermoscopy lens kits (₹300) and B2G licensing for rural health centers.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Tech Stack Tags -->
+                 <div class="card bg-slate-50 justify-center">
+                    <h2 class="section-header">
+                        <i class="fas fa-code"></i> Tech Stack
+                    </h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-bold text-slate-700 shadow-sm"><i class="fab fa-google text-blue-500"></i> Flutter</span>
+                        <span class="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-bold text-slate-700 shadow-sm"><i class="fas fa-brain text-orange-500"></i> TensorFlow</span>
+                        <span class="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-bold text-slate-700 shadow-sm"><i class="fas fa-cloud text-blue-400"></i> Cloud Run</span>
+                        <span class="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-bold text-slate-700 shadow-sm"><i class="fas fa-fire text-yellow-500"></i> Firebase</span>
+                        <span class="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-bold text-slate-700 shadow-sm">BERT</span>
+                        <span class="px-2 py-1 bg-white border border-slate-200 rounded text-[10px] font-bold text-slate-700 shadow-sm">Python</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer / References -->
+            <div class="col-span-12 mt-2">
+                <div class="border-t-2 border-slate-200 pt-3 flex justify-between items-end">
+                    <div class="w-3/4">
+                        <h4 class="text-[10px] font-bold text-slate-500 uppercase mb-1">References</h4>
+                        <p class="text-[9px] text-slate-400 leading-tight">
+                            1. SD-198 Skin Disease Dataset. | 2. DermNet Image Database. | 3. Esteva, A. et al. "Dermatologist-level classification of skin cancer", Nature (2017).
+                        </p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-teal-800">Engineered by Team SmartSkin</p>
+                        <p class="text-[10px] text-teal-600">VIT Hackathon 2026</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>
